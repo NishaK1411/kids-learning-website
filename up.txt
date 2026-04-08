@@ -1,0 +1,186 @@
+English – Lessons
+1.	Alphabets (A–Z)
+2.	Phonics & Letter Sounds
+3.	Simple Words
+4.	Simple Sentences
+5.	Rhymes & Short Stories
+ Mathematics – Lessons
+1.	Numbers & Counting
+2.	Addition
+3.	Subtraction
+4.	Shapes
+5.	Number Games
+Science – Lessons
+1.	Animals
+2.	Plants
+3.	Human Body
+4.	Water & Air
+5.	Day & Night
+General Knowledge (GK) – Lessons
+1.	Colours
+2.	Fruits & Vegetables
+3.	Festivals
+4.	Good Habits
+5.	Our Country
+Reference subject Card
+ 
+1. What Appears After Subject Selection?
+Example: Child clicks on Science
+ The Science Subject Page opens.
+The Science Subject Page shows:
+•	 Animals
+•	 Plants
+•	 Human Body
+•	 Solar System
+3. What Happens After Topic Selection?
+Example: Child clicks on Animals
+ The Animals Topic Page opens.
+This page shows three options:
+•	 Learn
+•	 Play Game
+•	 Quiz
+4. Learn (Learning Flow)
+When the child clicks Learn:
+1.	Learn Click
+
+2.	Animated Video / Images
+
+3.	Audio Explanation
+
+4.	Simple Examples
+
+5.	"Next" Button
+Learning Content Includes:
+•	Animal names
+•	Animal sounds
+•	Animal habitats (where they live)
+5.  Play Game (Game Flow)
+When the child clicks Play Game:
+1.	Play Game Click
+
+2.	Game Instructions (Audio + Images)
+
+3.	Game Starts
+
+4.	Correct / Wrong Feedback
+
+5.	Stars Earned
+Game Examples:
+•	Match animals with their homes
+•	Identify animals by listening to their sounds
+6. Take Quiz (Quiz Flow)
+When the child clicks Quiz:
+1.	Quiz Start
+
+2.	Question (Image / Audio)
+
+3.	Answer Selection
+
+4.	Instant Feedback
+
+5.	Score + Stars
+
+6.	Result Screen
+Result Screen Shows:
+•	 Number of stars earned
+•	 Badge earned (if any)
+•	 Message: “Well done!”
+7.  What Happens After Quiz or Game?
+ A Reward Screen is displayed.
+The Reward Screen Shows:
+•	Total stars earned
+•	New badge (if achieved)
+•	“Go Back to Dashboard” button
+8.  When Is Progress Saved?
+Progress is saved every time:
+•	A quiz is completed
+•	A game is completed
+•	A lesson is completed
+ All data is stored in the database automatically.
+9.  What Is Updated on the Parent Dashboard?
+The Parent Dashboard displays:
+•	Subject studied by the child
+•	Quiz scores
+•	Time spent learning
+•	Total stars earned
+ 10. Complete Simple Flow (One Line)
+Website Open
+•	 Child Login
+•	 Dashboard
+•	 Subject Selection
+•	 Topic Selection
+•	 Learn / Play Game / Quiz
+•	 Rewards
+•	 Progress Saved
+
+Note: Website should be Mobile responsive
+Quiz Working
+The child clicks on “Take Quiz” from the topic page.
+A Start Quiz button is shown.
+One question is shown at a time.
+ 4 options are displayed.
+The child selects an answer by clicking/tapping.
+No typing is required (child-friendly).
+As soon as the child selects an option:
+1.	Correct answer = green tick + happy sound
+2.	Wrong answer =gentle message + try-again sound
+Score & Stars Calculation
+•	For each correct answer: Stars are awarded.
+•	Example: 5 questions = 4 correct = 4 stars
+ Result Screen
+After all questions are completed, a Result Screen appears showing:
+•	 Total stars earned
+•	 Badge earned (if score is high)
+•	 Message like:
+“Well done!”
+“Great job!”
+Progress save (Backend)
+Automatically, the system saves:
+•	Subject name
+•	Topic name
+•	Quiz score
+•	Stars earned
+•	Time taken
+ Data is stored in the database 
+ Parent Dashboard Update
+When parents log in, they can see:
+•	Which quiz the child completed
+•	Quiz score
+•	Stars earned
+•	Learning progress
+
+Bugs found in the site 
+1.	After playing the game or completion of the game stars are not collecting
+2.	In the drawing module erase option should be there
+3.	And Pencil and paint brush gives the same effect of line
+4.	Drawing need fill up colour option 
+5.	After saving drawing when we see our gallery it should be editable 
+6.	And the lesson quiz or game interface should be interactive child friendly
+7.	After completion of lesson quiz or game of that related topic should be there
+8.	There is no option of back to the main dashboard
+9.	And parent dashboard should be professional
+10.	The game is not ending.
+11.	There is no option of stop the game or end the game.
+ 
+12.	Profile section cards are overlapping 
+13.	*Registration form*
+14.	Phone number: only numbers must be accepted and must be of 10 digits
+ 
+15.	Parent name: only characters Should  be accepted, now its accepting numbers as well
+ 
+16.	Register Form’s UI should be Proper
+17.	Change number jump game
+18.	Shaped should be mismatched
+19.	Each game needs play again option
+20.	 In Alphabet Adventure Game Always First Alphabet is correct 
+21.	Levels Should be Change as the Level Increases the difficulty Level Should be Increases
+
+ 
+
+22.	UI of Above Picture Should be child friendly
+23.	In math hero game, when enemy is defeated the block of enemy should be crushed or vanished, same goes to when we are defeated
+24.	Every Page should Have Back Option or Back Arrow
+25.	In the Learn page MCQ should be given
+
+
+

@@ -1,0 +1,11 @@
+# Ignore specific project documentation and archives
+kids.pdf
+kids.zip
+kidsup.docx
+up.txt
+
+# Ignore IDE configuration
+.trae/
+
+# Ignore gitignore itself (as requested)
+.gitignore
